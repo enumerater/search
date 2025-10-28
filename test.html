@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="search">
+        <div class="wapper">
+            <div class="search-main">
+                <input type="text" placeholder="搜索">
+                <img src="./搜索.png" alt="" style="width: 20px; height: 20px;">
+            </div>
+
+            <div class="mask">
+                <p>bilibili热搜</p>
+                <div class="search-many">
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            1
+                        </div>
+                        <div class="search-many-item-text">
+                            GEN战胜HLE晋级四强
+                        </div>
+                    </div>
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            2
+                        </div>
+                        <div class="search-many-item-text">
+                            十五五规划建议全文
+                        </div>
+                    </div>
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            3
+                        </div>
+                        <div class="search-many-item-text">
+                            台湾光复日提出为何引起震动
+                        </div>
+                    </div>
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            4
+                        </div>
+                        <div class="search-many-item-text">
+                            菲律宾贫富差距有多大
+                        </div>
+                    </div>
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            5
+                        </div>
+                        <div class="search-many-item-text">
+                            AI大战冠军教练竞猜S15
+                        </div>
+                    </div>
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            6
+                        </div>
+                        <div class="search-many-item-text">
+                            宙斯关键团被球果炸落龙坑
+                        </div>
+                    </div>
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            7
+                        </div>
+                        <div class="search-many-item-text">
+                            深度解析三部对打大男主剧
+                        </div>
+                    </div>
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            8
+                        </div>
+                        <div class="search-many-item-text">
+                            台湾省普通人的生活水平究竟如何
+                        </div>
+                    </div>
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            9
+                        </div>
+                        <div class="search-many-item-text">
+                            AL能否击败T1
+                        </div>
+                    </div>
+                    <div class="search-many-item">
+                        <div class="search-many-item-rank">
+                            10
+                        </div>
+                        <div class="search-many-item-text">
+                            鸣潮漂泊者为何深入人心
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script>
+    const input = document.querySelector('input');
+    const mask = document.querySelector('.mask');
+
+    input.addEventListener('focus', () => {
+        mask.style.display = 'block';
+        input.style.borderRadius = '8px 8px 0px 0px';
+    })
+
+    input.addEventListener('blur', () => {
+        mask.style.display = 'none';
+        input.style.borderRadius = '8px 8px 8px 8px';
+    })
+</script>
+
+<style>
+    .wapper{
+        margin-left: 50px;
+        margin-top: 50px;
+
+    }
+
+    .search{
+        img{
+            transform: translate(-30px, 10px);
+        }
+    }
+
+    .search-main{
+        display: flex;
+        input{
+            width: 514px;
+            height: 40px;
+            padding-left: 6px;
+            border-radius: 8px 8px 8px 8px;
+            border: none;
+            outline: none;
+            background-color: rgba(240, 237, 237);
+
+            
+        }
+    }
+
+
+    .mask{
+        width: 514px;
+        padding: 0px 4px;
+        padding-top: 4px;
+        border-radius: 0px 0px 8px 8px;
+        background-color: rgb(240, 237, 237);
+        padding-bottom: 10px;
+
+        display: none;
+
+    }
+
+    p{
+        font-size: 16px;
+        margin-left: 10px;
+    }
+
+    .search-many{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-left: 10px;
+        gap: 10px;
+    }
+
+    .search-many-item{
+        display: flex;
+        gap: 6px;
+        white-space: nowrap;
+    }
+
+    .search-many-item-rank{
+        font-size: 16px;
+        color: rgb(128, 128, 128);
+    }
+
+</style>
+</html>
